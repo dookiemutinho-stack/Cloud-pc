@@ -1,1 +1,19 @@
+devcontainer/devcontainer.json):
+{
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [
+    6080
+  ],
+  "portsAttributes": {
+    "6080": {
+      "label": "desktop"
+    }
+  },
+  "hostRequirements": {
+    "cpus": 4
+  }
+}
 # Cloud-pc
